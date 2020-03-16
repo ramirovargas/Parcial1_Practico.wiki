@@ -10,3 +10,7 @@
     - Estudiante MISO - 201910642
     - Fortalezas en Back-end / Java 👨🏻‍💻
     - r.vargas@uniandes.edu.co
+
+[Pruebas exploratorias](https://github.com/ramirovargas/Parcial1_Practico/wiki/Pruebas-exploratorias)
+[Estrategia de pruebas](https://github.com/ramirovargas/Parcial1_Practico/wiki/Estrategia-de-pruebas)
+[Bugs encontrados](https://github.com/ramirovargas/Parcial1_Practico/wiki/Bugs)
