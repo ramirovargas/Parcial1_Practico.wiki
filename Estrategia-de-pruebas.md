@@ -4,7 +4,8 @@
 RedReader, es una apliacion que funciona como una interfaz de Reddit, esta puede funcionar entrando como invitado o como usuario logueado y ver los post de reddit del usuario cometar, interactuar ..etc
 
 # Contexto de ejecución del proceso de pruebas
-Presupuesto Se estima un total de 8 horas / hombre 
+Presupuesto Se estima un total de 8 horas / hombre }
+
 Estimado media hora maquina dependiendo del tiempo que tome las pruebas
 
 # infraestructura disponible (Servidores locales)
@@ -16,7 +17,7 @@ Herramientas a usar Adb(Emulador), ApkDecomplier, Monkey testing(ADB)
 La pruebas serán funcionales con capturas de pantalla de el resultado de los flujos de ejecución para poder realizar pruebas de regresión visual de la comparación entre las apps
 
 # Objetivo de proceso de pruebas
-El objetivo es encontrar minimo 10 bugs que se encuentran en la aplicacion modificada.
+El objetivo es encontrar minimo 10 bugs que se encuentran en la aplicación modificada.
 
 # Funcionalidades
 funcionalidades a probar detectadas en la exploración inicial.
