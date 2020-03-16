@@ -4,7 +4,8 @@
 RedReader, es una apliacion que funciona como una interfaz de Reddit, esta puede funcionar entrando como invitado o como usuario logueado y ver los post de reddit del usuario cometar, interactuar ..etc
 
 # Contexto de ejecución del proceso de pruebas
-Presupuesto Se estima un total de 8 horas / hombre desarrollar una suite de pruebas adecuada para los objetivos del sprint (parcial).
+Presupuesto Se estima un total de 8 horas / hombre 
+Estimado media hora maquina dependiendo del tiempo que tome las pruebas
 
 # infraestructura disponible (Servidores locales)
 
