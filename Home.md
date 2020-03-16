@@ -13,6 +13,8 @@
 
 ## Pruebas realizadas Web
 
+[Pruebas Web](https://github.com/angelaanaya2309/SetPruebas_todoist)
+
 ## Pruebas realizadas movil
 [Pruebas exploratorias](https://github.com/ramirovargas/Parcial1_Practico/wiki/Pruebas-exploratorias)
 
