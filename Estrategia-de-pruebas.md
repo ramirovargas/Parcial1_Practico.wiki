@@ -9,7 +9,7 @@ Estimado media hora maquina dependiendo del tiempo que tome las pruebas
 
 # infraestructura disponible (Servidores locales)
 
-Herramientas a usar Adb(Emulador), ApkDecomplier, Calabash , Reesembler js
+Herramientas a usar Adb(Emulador), ApkDecomplier, Monkey testing(ADB) 
 
 # Funcional o no funcional?
 
@@ -34,4 +34,4 @@ A este corte las pruebas serán de tipo manuales (smoke) / End2End desde un nive
 
 |         | Aceptación | Sistema | Integración | Unitaria |
 |---------|:----------:|:-------:|:-----------:|:--------:|
-| End2End |     ✔️     |   ✔️   |             |          |
+| Monkey |     ✔️     |   ✔️   |             |          |
