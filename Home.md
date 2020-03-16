@@ -11,7 +11,9 @@
     - Fortalezas en Back-end / Java 👨🏻‍💻
     - r.vargas@uniandes.edu.co
 
-# Prubas realizadas
+## Pruebas realizadas Web
+
+## Pruebas realizadas movil
 [Pruebas exploratorias](https://github.com/ramirovargas/Parcial1_Practico/wiki/Pruebas-exploratorias)
 
 [Estrategia de pruebas](https://github.com/ramirovargas/Parcial1_Practico/wiki/Estrategia-de-pruebas)
