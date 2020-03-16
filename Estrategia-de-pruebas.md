@@ -8,7 +8,7 @@ Presupuesto Se estima un total de 8 horas / hombre desarrollar una suite de prue
 
 # infraestructura disponible (Servidores locales)
 
-# Herramientas a usar Adb(Emulador), ApkDecomplier, Calabash , Reesembler js
+Herramientas a usar Adb(Emulador), ApkDecomplier, Calabash , Reesembler js
 
 # Funcional o no funcional?
 
@@ -17,7 +17,7 @@ La pruebas serán funcionales con capturas de pantalla de el resultado de los fl
 # Objetivo de proceso de pruebas
 El objetivo es encontrar minimo 10 bugs que se encuentran en la aplicacion modificada.
 
-Funcionalidades
+# Funcionalidades
 funcionalidades a probar detectadas en la exploración inicial.
 
 * Ir a la sección de cuenta.
